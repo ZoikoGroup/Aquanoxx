@@ -10,6 +10,9 @@
   --color-foreground: var(--foreground);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
+  --font-manrope: var(--font-manrope-loaded);
+  --font-archivo: var(--font-archivo-loaded);
+  --font-fraunces: var(--font-fraunces-loaded);
 }
 
 @media (prefers-color-scheme: dark) {
@@ -17,6 +20,11 @@
     --background: #0a0a0a;
     --foreground: #ededed;
   }
+}
+
+html,
+body {
+  overflow-x: clip;
 }
 
 body {
